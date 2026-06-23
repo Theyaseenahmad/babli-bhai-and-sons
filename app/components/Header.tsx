@@ -153,12 +153,12 @@ export default function Header({
           {/* Actions */}
           <div className="flex items-center gap-1 md:gap-3">
 
-            <button
+            {/* <button
               onClick={onSearchOpen}
               className="p-2 hover:text-[#C9A227]"
             >
               <Search className="w-4 h-4" />
-            </button>
+            </button> */}
 
 
             <button
@@ -225,47 +225,47 @@ export default function Header({
 
 
       {/* Mobile Menu */}
-      <Sheet
-        open={open}
-        onOpenChange={setOpen}
-      >
-        <SheetContent
-          side="right"
-          className="bg-[#F8F5EF] w-[85vw]"
+      {/* Mobile Menu */}
+<Sheet open={open} onOpenChange={setOpen}>
+  <SheetContent
+    side="right"
+    className="bg-[#F8F5EF] w-4/5 max-w-sm sm:w-[350px] p-6 text-[#1A1A1A] border-l border-[#E5DFD2]"
+  >
+    <SheetHeader className="text-left">
+      <SheetTitle className="font-serif-display text-2xl tracking-wide text-stone-900">
+        Menu
+      </SheetTitle>
+    </SheetHeader>
+
+    <div className="mt-8 flex flex-col gap-5 h-[calc(100vh-80px)] overflow-y-auto pr-2">
+      {NAV.map((item) => (
+        <button
+          key={item}
+          onClick={() => {
+            setOpen(false);
+            handleNavigation(item);
+          }}
+          className="
+            text-left
+            text-sm
+            tracking-[0.2em]
+            uppercase
+            border-b
+            border-[#E5DFD2]
+            pb-4
+            text-stone-700
+            hover:text-stone-900
+            transition-colors
+            focus:outline-none
+          "
         >
+          {item}
+        </button>
+      ))}
+    </div>
+  </SheetContent>
+</Sheet>
 
-          <SheetHeader>
-            <SheetTitle className="font-serif-display text-2xl">
-              Menu
-            </SheetTitle>
-          </SheetHeader>
-
-
-          <div className="mt-8 flex flex-col gap-5">
-            {NAV.map((item) => (
-              <button
-                key={item}
-                onClick={() => {
-                  setOpen(false)
-                  handleNavigation(item)
-                }}
-                className="
-                  text-left
-                  text-sm
-                  tracking-[0.2em]
-                  uppercase
-                  border-b
-                  border-[#E5DFD2]
-                  pb-4
-                "
-              >
-                {item}
-              </button>
-            ))}
-          </div>
-
-        </SheetContent>
-      </Sheet>
     </>
   )
 }
