@@ -124,7 +124,7 @@ export default function Header({
             </span>
 
             <span className="font-serif-display text-2xl md:text-3xl italic font-light">
-              SAFA HOUSE
+              SAFA
             </span>
           </button>
 
