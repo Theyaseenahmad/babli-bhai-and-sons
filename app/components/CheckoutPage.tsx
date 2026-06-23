@@ -133,7 +133,7 @@ export default function CheckoutPage({
     <div className="
       pt-12
       pb-24
-      container
+      w-full
       mx-auto
       px-6
     ">

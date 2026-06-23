@@ -32,7 +32,7 @@ const SERVICES = [
 
 export default function Customization() {
   return (
-    <section className="py-24 md:py-32 container mx-auto px-6">
+    <section className="py-24 md:py-32 w-full mx-auto px-6">
 
       <SectionHeading
         eyebrow="Bespoke"

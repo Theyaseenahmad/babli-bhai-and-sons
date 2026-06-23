@@ -31,7 +31,7 @@ export default function CollectionBanners({
 
       {/* Heading */}
       <div className="
-        container
+        w-full
         mx-auto
         px-6
         mb-16

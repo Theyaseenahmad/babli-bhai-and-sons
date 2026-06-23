@@ -22,7 +22,7 @@ export default function InstagramGallery({
     ">
 
       <div className="
-        container
+        w-full
         mx-auto
         px-6
       ">

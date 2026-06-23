@@ -91,7 +91,7 @@ export default function Newsletter() {
 
       <div className="
         relative
-        container
+        w-full
         mx-auto
         px-6
         text-center

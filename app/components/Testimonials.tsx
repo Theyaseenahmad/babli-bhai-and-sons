@@ -33,7 +33,7 @@ export default function Testimonials({
     <section className="
       py-24
       md:py-32
-      container
+      w-full
       mx-auto
       px-6
     ">

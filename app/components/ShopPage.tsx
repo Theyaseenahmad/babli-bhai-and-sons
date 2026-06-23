@@ -134,7 +134,7 @@ export default function ShopPage({
     ">
 
       <div className="
-        container
+        w-full
         mx-auto
         px-6
       ">

@@ -73,29 +73,29 @@ export default function Header({
   return (
     <>
       {/* Top Announcement Bar */}
-      <div className="bg-[#111] text-[#F8F5EF] text-[11px] tracking-[0.25em] uppercase overflow-hidden">
-        <div className="flex whitespace-nowrap animate-marquee py-2.5">
-          {[...Array(2)].map((_, i) => (
-            <div key={i} className="flex shrink-0">
-              {[
-                "Premium Craftsmanship",
-                "Timeless Style",
-                "Worldwide Delivery",
-                "Bespoke Tailoring",
-                "Heritage Since 1947",
-              ].map((text, j) => (
-                <span
-                  key={j}
-                  className="mx-8 flex items-center gap-8"
-                >
-                  <span>{text}</span>
-                  <span className="text-[#C9A227]">✦</span>
-                </span>
-              ))}
-            </div>
-          ))}
-        </div>
+      <div className="bg-[#111] text-[#F8F5EF] text-[11px] tracking-[0.25em] uppercase overflow-hidden w-full">
+  <div className="flex whitespace-nowrap animate-marquee py-2.5 w-max">
+    {[...Array(2)].map((_, i) => (
+      <div key={i} className="flex shrink-0">
+        {[
+          "Premium Craftsmanship",
+          "Timeless Style",
+          "Worldwide Delivery",
+          "Bespoke Tailoring",
+          "Heritage Since 1947",
+        ].map((text, j) => (
+          <span
+            key={j}
+            className="mx-8 flex items-center gap-8 shrink-0"
+          >
+            <span>{text}</span>
+            <span className="text-[#C9A227]">✦</span>
+          </span>
+        ))}
       </div>
+    ))}
+  </div>
+</div>
 
 
       {/* Header */}
@@ -109,7 +109,7 @@ export default function Header({
           }
         `}
       >
-        <div className="container mx-auto px-6 py-5 flex items-center justify-between">
+        <div className="w-full mx-auto px-6 py-5 flex items-center justify-between">
 
           <button
             onClick={() => onNav("home")}

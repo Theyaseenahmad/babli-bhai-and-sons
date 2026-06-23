@@ -24,7 +24,7 @@ export default function Footer() {
     ">
 
       <div className="
-        container
+        w-full
         mx-auto
         px-6
       ">

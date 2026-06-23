@@ -310,6 +310,7 @@ export default function Page() {
     <div className="
       min-h-screen
       bg-[#F8F5EF]
+      
       text-[#111]
     ">
 

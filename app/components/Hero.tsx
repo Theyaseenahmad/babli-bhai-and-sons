@@ -12,7 +12,7 @@ type HeroProps = {
 
 export default function Hero({ onShop }: HeroProps) {
   return (
-    <section className="relative h-[92vh] min-h-[640px] overflow-hidden">
+    <section className="relative w-full h-[92vh] min-h-[640px] overflow-hidden">
 
       {/* Background */}
       <div className="absolute inset-0">
@@ -36,7 +36,7 @@ export default function Hero({ onShop }: HeroProps) {
       <div className="
         relative
         h-full
-        container
+        
         mx-auto
         px-6
         flex

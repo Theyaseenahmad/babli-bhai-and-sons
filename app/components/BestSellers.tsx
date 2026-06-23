@@ -36,7 +36,7 @@ export default function BestSellers({
   return (
     <section className="py-24 md:py-32 bg-[#EFEAE0]/40">
 
-      <div className="container mx-auto px-6">
+      <div className="w-full mx-auto px-6">
 
         <SectionHeading
           eyebrow="Most Coveted"

@@ -69,7 +69,7 @@ export default function FeaturedCategories({
   onCategory,
 }: FeaturedCategoriesProps) {
   return (
-   <section className="relative py-24 md:py-32 container mx-auto px-6 overflow-hidden rounded-2xl">
+   <section className="relative py-24 md:py-32 w-full mx-auto px-6 overflow-hidden rounded-2xl">
   {/* The Background Image Component Context */}
   <img
     src="https://images.pexels.com/photos/9890206/pexels-photo-9890206.jpeg"
