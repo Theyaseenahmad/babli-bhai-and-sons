@@ -32,7 +32,7 @@ import CartSheet from './components/CartSheet'
 import Testimonials from './components/Testimonials'
 import InstagramGallery from './components/InstagramGallery'
 
- export const CATEGORIES = [
+  const CATEGORIES = [
     { name: "Men's Collection", image: 'https://images.unsplash.com/photo-1681717055630-c62333c22fec?w=1200', tagline: 'Royal silhouettes' },
     { name: "Women's Collection", image: 'https://images.unsplash.com/photo-1600685890506-593fdf55949b?w=1200', tagline: 'Timeless grace' },
     { name: 'Wedding Collection', image: 'https://images.unsplash.com/photo-1610173827043-9db50e0d8ef9?w=1200', tagline: 'For the most sacred day' },
@@ -41,14 +41,14 @@ import InstagramGallery from './components/InstagramGallery'
     { name: 'New Arrivals', image: 'https://images.unsplash.com/photo-1760080838961-4208536db385?w=1200', tagline: 'Just unveiled' }
   ];
 
-  export const TESTIMONIALS = [
+   const TESTIMONIALS = [
     { name: 'Anaya Kapoor', city: 'Mumbai', text: 'My bridal lehenga was beyond a dress — it was an heirloom. Every stitch told a story.', rating: 5 },
     { name: 'Vikram Singh', city: 'Jaipur', text: 'The sherwani fit like it was sculpted on me. Old-world craftsmanship, modern silhouette.', rating: 5 },
     { name: 'Priya Mehta', city: 'London', text: 'Their team turned my Pinterest dreams into reality. The customization process was a dream.', rating: 5 },
     { name: 'Arjun Reddy', city: 'Hyderabad', text: 'Impeccable tailoring, royal detailing. This is luxury done right.', rating: 5 }
   ];
 
-  export const PRODUCTS = [
+   const PRODUCTS = [
     { id: 'p1', name: 'Royal Ivory Sherwani', category: "Men's Collection", collection: 'Wedding', price: 84500, originalPrice: 95000, rating: 4.9, reviews: 124, image: 'https://images.unsplash.com/photo-1681717055630-c62333c22fec?w=900', images: ['https://images.unsplash.com/photo-1681717055630-c62333c22fec?w=1200','https://images.unsplash.com/photo-1760080838961-4208536db385?w=1200','https://images.unsplash.com/photo-1534217466718-ef4950786e24?w=1200'], description: 'A masterpiece of regal craftsmanship — hand-embroidered ivory sherwani with antique zardozi and pearl detailing. Tailored from finest raw silk.', material: 'Pure Raw Silk, Velvet Lining', care: 'Dry clean only. Store in muslin cloth.', sizes: ['38','40','42','44','46'], colors: ['Ivory','Gold','Maroon'], tag: 'Bestseller' },
     { id: 'p2', name: 'Heritage Embroidered Kurta', category: "Men's Collection", collection: 'Festive', price: 24500, originalPrice: 28000, rating: 4.8, reviews: 89, image: 'https://images.unsplash.com/photo-1760080838961-4208536db385?w=900', images: ['https://images.unsplash.com/photo-1760080838961-4208536db385?w=1200','https://images.unsplash.com/photo-1534217466718-ef4950786e24?w=1200'], description: 'An understated statement of elegance. Cotton-silk kurta with delicate chikankari and a crepe inner.', material: 'Cotton-Silk Blend', care: 'Dry clean recommended.', sizes: ['S','M','L','XL','XXL'], colors: ['Cream','Onyx','Saffron'], tag: 'New' },
     { id: 'p3', name: 'Bespoke Midnight Blazer', category: "Men's Collection", collection: 'Luxury Essentials', price: 38900, originalPrice: 45000, rating: 4.7, reviews: 56, image: 'https://images.unsplash.com/photo-1534217466718-ef4950786e24?w=900', images: ['https://images.unsplash.com/photo-1534217466718-ef4950786e24?w=1200','https://images.unsplash.com/photo-1610047402714-307d99a677db?w=1200'], description: 'A sculpted Italian-cut blazer in midnight wool with grosgrain lapels. Worn solo or layered with our heritage kurta.', material: 'Italian Wool, Silk Lining', care: 'Dry clean only.', sizes: ['38','40','42','44'], colors: ['Midnight','Charcoal'], tag: 'Limited' },
@@ -63,7 +63,7 @@ import InstagramGallery from './components/InstagramGallery'
     { id: 'p12', name: 'The Couture Lehenga — Emerald', category: "Women's Collection", collection: 'Wedding', price: 225000, originalPrice: 265000, rating: 4.9, reviews: 28, image: 'https://images.unsplash.com/photo-1610173827043-9db50e0d8ef9?w=900', images: ['https://images.unsplash.com/photo-1610173827043-9db50e0d8ef9?w=1200'], description: 'Emerald velvet lehenga with real-zari and crystal embroidery. Made-to-measure couture.', material: 'Velvet, Real Zari, Crystals', care: 'Dry clean only.', sizes: ['XS','S','M','L','XL'], colors: ['Emerald','Ruby','Sapphire'], tag: 'Couture' }
   ];
 
-  export const INSTAGRAM_GALLERY = [
+   const INSTAGRAM_GALLERY = [
     'https://images.unsplash.com/photo-1681717055630-c62333c22fec?w=600',
     'https://images.unsplash.com/photo-1600685890506-593fdf55949b?w=600',
     'https://images.unsplash.com/photo-1760080838961-4208536db385?w=600',
@@ -74,7 +74,7 @@ import InstagramGallery from './components/InstagramGallery'
     'https://images.unsplash.com/photo-1571908599407-cdb918ed83bf?w=600'
   ];
 
-  export const COLLECTION_BANNERS = [
+   const COLLECTION_BANNERS = [
     { title: 'The Wedding Edit', subtitle: 'Heirlooms in the making', image: 'https://images.unsplash.com/photo-1610173827043-9db50e0d8ef9?w=1600' },
     { title: 'Festive Collection', subtitle: 'Light. Lustre. Legacy.', image: 'https://images.unsplash.com/flagged/photo-1551854716-8b811be39e7e?w=1600' },
     { title: 'Luxury Essentials', subtitle: 'Timeless silhouettes', image: 'https://images.unsplash.com/photo-1534217466718-ef4950786e24?w=1600' },
