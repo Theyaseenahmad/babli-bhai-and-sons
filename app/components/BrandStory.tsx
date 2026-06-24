@@ -44,7 +44,7 @@ export default function BrandStory() {
 
           <img
             src="https://images.unsplash.com/photo-1503160865267-af4660ce7bf2?w=1200"
-            alt="Maharani Atelier heritage craftsmanship"
+            alt="Banawat Atelier heritage craftsmanship"
             className="
               w-full
               h-full
@@ -53,7 +53,7 @@ export default function BrandStory() {
           />
 
 
-          <div className="
+          {/* <div className="
             absolute
             bottom-8
             left-8
@@ -79,7 +79,7 @@ export default function BrandStory() {
               Years of Craft
             </p>
 
-          </div>
+          </div> */}
 
         </motion.div>
 
@@ -147,7 +147,7 @@ export default function BrandStory() {
             mb-5
             text-lg
           ">
-            Every creation from Maharani Atelier reflects craftsmanship,
+            Every creation from Banawat Boutique reflects craftsmanship,
             tradition, and modern elegance — a quiet dialogue between
             centuries-old technique and the spirit of today.
           </p>
@@ -158,7 +158,7 @@ export default function BrandStory() {
             leading-relaxed
             mb-8
           ">
-            From our karkhana in Jaipur, master artisans hand-embroider
+            master artisans hand-embroider
             each garment with techniques passed through generations.
             We do not chase trends; we preserve treasures.
           </p>

@@ -66,7 +66,7 @@ export default function Hero({ onShop }: HeroProps) {
             text-[#C9A227]
             mb-6
           ">
-            Ashapura Safa House — Est. 1947
+            BANAWAT — Har Pehrawa, Ek Banawat
           </p>
 
 
@@ -79,16 +79,17 @@ export default function Hero({ onShop }: HeroProps) {
             leading-[1.05]
             tracking-tight
           ">
-            Where Heritage
-            <br />
+            Quality you can trust  
+            
 
-            <span className="italic font-extralight">
-              Meets Modern
+            <span className="italic font-extralight ml-2">
+              designs 
             </span>
-
             <br />
 
-            Luxury
+            you’ll love
+
+           
           </h1>
 
 

@@ -54,7 +54,7 @@ export default function Footer() {
                 text-2xl
                 text-[#F8F5EF]
               ">
-                Ashapura
+                Banawat
               </span>
 
 
@@ -73,7 +73,7 @@ export default function Footer() {
                 italic
                 font-light
               ">
-                Safa House
+                Boutique
               </span>
 
             </div>
@@ -160,7 +160,7 @@ export default function Footer() {
               text-[#F8F5EF]
               mb-5
             ">
-              ASH
+              Banawat
             </h4>
 
 
@@ -178,7 +178,7 @@ export default function Footer() {
               </li>
 
               <li>
-                concierge@maharani.ash
+                concierge@Banawat.boutique
               </li>
 
 
@@ -217,7 +217,7 @@ export default function Footer() {
         ">
 
           <p>
-            © 2025 ASH. All rights reserved.
+            © 2026 BANAWAT. All rights reserved.
           </p>
 
 

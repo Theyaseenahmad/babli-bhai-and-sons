@@ -2,6 +2,7 @@
 
 "use client"
 
+
 import { useEffect, useState } from "react"
 import {
   Search,
@@ -11,12 +12,15 @@ import {
   Menu,
 } from "lucide-react"
 
+
+
 import {
   Sheet,
   SheetContent,
   SheetHeader,
   SheetTitle,
 } from "@/components/ui/sheet"
+import Image from "next/image"
 
 const NAV = [
   "Home",
@@ -78,11 +82,13 @@ export default function Header({
     {[...Array(2)].map((_, i) => (
       <div key={i} className="flex shrink-0">
         {[
+         "Custom Ethnic" , 
+          "Western ",
+          "Indo-western Wear",
           "Premium Craftsmanship",
           "Timeless Style",
-          "Worldwide Delivery",
+          "Pan India Shipping",
           "Bespoke Tailoring",
-          "Heritage Since 1947",
         ].map((text, j) => (
           <span
             key={j}
@@ -116,15 +122,15 @@ export default function Header({
             className="flex items-center gap-2"
           >
             <span className="font-serif-display text-2xl md:text-3xl">
-              ASHAPURA 
+              BANAWAT 
             </span>
 
-            <span className="text-[#C9A227] text-2xl">
-              ✦
+            <span className="text-[#C9A227] text-2xl rounded-full overflow-hidden">
+              <Image src="/assets/logo.jpg" alt="BANAWAT" width={32} height={32} />
             </span>
 
             <span className="font-serif-display text-2xl md:text-3xl italic font-light">
-              SAFA
+              BTQ
             </span>
           </button>
 

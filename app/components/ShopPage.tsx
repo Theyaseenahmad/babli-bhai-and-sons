@@ -33,7 +33,7 @@ type ShopPageProps = {
 
 const CATEGORIES = [
   "All",
-  "Men's Collection",
+  "Handmade Collection",
   "Women's Collection",
   "Accessories",
   "Wedding",
@@ -154,7 +154,7 @@ export default function ShopPage({
             text-[#C9A227]
             mb-4
           ">
-            Maison Maharani
+            Maison Banawat
           </p>
 
 
@@ -242,17 +242,15 @@ export default function ShopPage({
           ">
 
 
-            <div className="relative">
-
-              <Search className="
-                absolute
-                left-3
-                top-1/2
-                -translate-y-1/2
-                w-4
-                h-4
-                text-[#6b6b6b]
-              "/>
+           <div className="relative flex items-start h-full">
+  {/* <Search className="
+    absolute
+    left-3
+    w-4
+    h-4
+    text-[#6b6b6b]
+    pointer-events-none
+  "/> */}
 
 
               <Input

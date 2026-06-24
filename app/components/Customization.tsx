@@ -21,7 +21,7 @@ const SERVICES = [
   {
     icon: Award,
     title: "Personal Styling",
-    text: "A dedicated atelier consultant to guide every detail.",
+    text: "A dedicated banawat consultant to guide every detail.",
   },
   {
     icon: ShieldCheck,

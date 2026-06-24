@@ -106,7 +106,7 @@ export default function Newsletter() {
           text-[#C9A227]
           mb-5
         ">
-          The Atelier Letter
+          The Banawat Letter
         </p>
 
 
@@ -133,7 +133,7 @@ export default function Newsletter() {
           text-[#F8F5EF]/70
           mb-10
         ">
-          Private previews, atelier stories, and invitations
+          Private previews, banawat stories, and invitations
           to exclusive showings.
         </p>
 
