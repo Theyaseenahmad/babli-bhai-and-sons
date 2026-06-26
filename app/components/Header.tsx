@@ -122,15 +122,15 @@ export default function Header({
             className="flex items-center gap-2"
           >
             <span className="font-serif-display text-2xl md:text-3xl">
-              BANAWAT 
+              Babli Bhai 
             </span>
 
             <span className="text-[#C9A227] text-2xl rounded-full overflow-hidden">
-              <Image src="/assets/logo.jpg" alt="BANAWAT" width={32} height={32} />
+              <Image src="/assets/logoB.jpg" alt="Babli Bhai & Sons" width={32} height={32} />
             </span>
 
             <span className="font-serif-display text-2xl md:text-3xl italic font-light">
-              BTQ
+              Sons
             </span>
           </button>
 

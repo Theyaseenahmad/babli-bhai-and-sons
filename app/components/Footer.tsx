@@ -54,7 +54,7 @@ export default function Footer() {
                 text-2xl
                 text-[#F8F5EF]
               ">
-                Banawat
+                Babli Bhai & Sons
               </span>
 
 
@@ -73,7 +73,7 @@ export default function Footer() {
                 italic
                 font-light
               ">
-                Boutique
+                
               </span>
 
             </div>
@@ -160,7 +160,7 @@ export default function Footer() {
               text-[#F8F5EF]
               mb-5
             ">
-              Banawat
+              Babli Bhai & Sons
             </h4>
 
 
@@ -178,7 +178,7 @@ export default function Footer() {
               </li>
 
               <li>
-                concierge@Banawat.boutique
+                concierge@BabliBhai&AndSons
               </li>
 
 
@@ -217,7 +217,7 @@ export default function Footer() {
         ">
 
           <p>
-            © 2026 BANAWAT. All rights reserved.
+            © 2026 Babli Bhai & Sons. All rights reserved.
           </p>
 
 

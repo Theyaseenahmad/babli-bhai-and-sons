@@ -28,8 +28,8 @@ export default function InstagramGallery({
       ">
 
         <SectionHeading
-          eyebrow="@banawat.boutique"
-          title="The Banawat Diaries"
+          eyebrow="@BabliBhaiAndSons"
+          title="Babli Bhai & Sons"
           sub="Follow our journey on Instagram"
         />
 
@@ -79,7 +79,7 @@ export default function InstagramGallery({
 
               <img
                 src={image}
-                alt="banawat Boutique Instagram"
+                alt="Babli Bhai & Sons Instagram"
                 className="
                   w-full
                   h-full

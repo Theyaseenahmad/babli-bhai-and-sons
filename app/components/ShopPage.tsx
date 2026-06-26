@@ -34,8 +34,8 @@ type ShopPageProps = {
 const CATEGORIES = [
   "All",
   "Handmade Collection",
-  "Women's Collection",
-  "Accessories",
+  "Ethnic Wear",
+  "Bestsellers",
   "Wedding",
   "Festive",
   "Luxury Essentials",
@@ -154,7 +154,7 @@ export default function ShopPage({
             text-[#C9A227]
             mb-4
           ">
-            Maison Banawat
+            Maison
           </p>
 
 

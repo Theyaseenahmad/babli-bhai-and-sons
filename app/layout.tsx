@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "BANAWAT",
-  description: "Har Pehrawa, Ek Banawat",
+  title: "Babli Bhai & Sons",
+  description: "Fabric | Customise | Design",
 };
 
 export default function RootLayout({

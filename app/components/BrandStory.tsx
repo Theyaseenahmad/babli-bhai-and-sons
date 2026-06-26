@@ -43,8 +43,8 @@ export default function BrandStory() {
         >
 
           <img
-            src="https://images.unsplash.com/photo-1503160865267-af4660ce7bf2?w=1200"
-            alt="Banawat Atelier heritage craftsmanship"
+            src="/assets/b15.png"
+            alt="Babli bhai & sons Atelier heritage craftsmanship"
             className="
               w-full
               h-full
@@ -147,7 +147,7 @@ export default function BrandStory() {
             mb-5
             text-lg
           ">
-            Every creation from Banawat Boutique reflects craftsmanship,
+            Every creation from Babli bhai & sons reflects craftsmanship,
             tradition, and modern elegance — a quiet dialogue between
             centuries-old technique and the spirit of today.
           </p>

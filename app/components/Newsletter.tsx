@@ -76,7 +76,7 @@ export default function Newsletter() {
       ">
 
         <img
-          src="https://images.unsplash.com/photo-1571908599407-cdb918ed83bf?w=2000"
+          src="assets/b15.png"
           alt=""
           className="
             w-full
@@ -106,7 +106,7 @@ export default function Newsletter() {
           text-[#C9A227]
           mb-5
         ">
-          The Banawat Letter
+          The Babli Bhai & Sons Letter
         </p>
 
 
@@ -133,7 +133,7 @@ export default function Newsletter() {
           text-[#F8F5EF]/70
           mb-10
         ">
-          Private previews, banawat stories, and invitations
+          Private previews, Babli Bhai & Sons stories, and invitations
           to exclusive showings.
         </p>
 

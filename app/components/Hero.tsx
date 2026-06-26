@@ -17,7 +17,7 @@ export default function Hero({ onShop }: HeroProps) {
       {/* Background */}
       <div className="absolute inset-0">
         <img
-          src="https://images.pexels.com/photos/31567538/pexels-photo-31567538.jpeg"
+          src="https://images.pexels.com/photos/33322413/pexels-photo-33322413.jpeg"
           alt="Atelier Maharani collection"
           className="w-full h-full object-cover"
         />
@@ -66,7 +66,7 @@ export default function Hero({ onShop }: HeroProps) {
             text-[#C9A227]
             mb-6
           ">
-            BANAWAT — Har Pehrawa, Ek Banawat
+            Babli Bhai & Sons — Fabric | Customise | Design
           </p>
 
 

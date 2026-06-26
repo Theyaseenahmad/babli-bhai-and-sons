@@ -21,7 +21,7 @@ const SERVICES = [
   {
     icon: Award,
     title: "Personal Styling",
-    text: "A dedicated banawat consultant to guide every detail.",
+    text: "A dedicated Babli bhai & sons consultant to guide every detail.",
   },
   {
     icon: ShieldCheck,
